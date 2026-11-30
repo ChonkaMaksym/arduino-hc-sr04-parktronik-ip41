@@ -1,3 +1,4 @@
+HCSR04@2.0.0
 Adafruit GFX Library@1.12.6
 Adafruit SSD1306@2.5.17
 DHT sensor library@1.4.7
