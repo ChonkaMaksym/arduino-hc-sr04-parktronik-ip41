@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#111}.title{font-size:27px;font-weight:bold}.lbl{font-size:16px}.small{font-size:14px}.part{fill:white;stroke:#111;stroke-width:2}.wire{fill:none;stroke:#111;stroke-width:2}.pwr{fill:none;stroke:#900;stroke-width:2}.gnd{fill:none;stroke:#222;stroke-width:2}.net{font-weight:bold;font-size:14px}</style>
+<text class="title" x="750" y="40" text-anchor="middle">Принципова електрична схема парктроніка HC-SR04</text>
+<path class="pwr" d="M430,100 L1380,100"/>
+<text class="net" x="1390" y="105" text-anchor="start">+5 V</text>
+<path class="gnd" d="M430,840 L1380,840"/>
+<text class="net" x="1390" y="845" text-anchor="start">GND</text>
+<rect class="part" x="70" y="270" width="300" height="400" rx="3"/>
+<text class="lbl" x="220.0" y="298" text-anchor="middle">Arduino Uno R3</text>
+<text class="small" x="220.0" y="320" text-anchor="middle">ATmega328P; живлення від USB / 5 V</text>
+<path class="wire" d="M370,340 L410,340"/>
+<text class="small" x="420" y="345" text-anchor="start">D4  DHT DATA</text>
+<path class="wire" d="M370,390 L410,390"/>
+<text class="small" x="420" y="395" text-anchor="start">D5  LED</text>
+<path class="wire" d="M370,440 L410,440"/>
+<text class="small" x="420" y="445" text-anchor="start">D6  BUZZER</text>
+<path class="wire" d="M370,490 L410,490"/>
+<text class="small" x="420" y="495" text-anchor="start">D7  HC TRIG</text>
+<path class="wire" d="M370,540 L410,540"/>
+<text class="small" x="420" y="545" text-anchor="start">D8  HC ECHO</text>
+<path class="wire" d="M370,590 L410,590"/>
+<text class="small" x="420" y="595" text-anchor="start">A4  SDA</text>
+<path class="wire" d="M370,630 L410,630"/>
+<text class="small" x="420" y="635" text-anchor="start">A5  SCL</text>
+<path class="pwr" d="M370,300 L430,300"/>
+<text class="net" x="420" y="290" text-anchor="start">5V</text>
+<path class="pwr" d="M430,100 L430,300"/>
+<path class="gnd" d="M370,660 L430,660"/>
+<text class="net" x="420" y="680" text-anchor="start">GND</text>
+<path class="gnd" d="M430,660 L430,840"/>
+<rect class="part" x="1040" y="400" width="300" height="180" rx="3"/>
+<text class="lbl" x="1190.0" y="428" text-anchor="middle">HC-SR04</text>
+<text class="small" x="1190.0" y="450" text-anchor="middle">ultrasonic module</text>
+<path class="wire" d="M1000,420 L1040,420"/>
+<text class="small" x="990" y="425" text-anchor="end">VCC</text>
+<path class="wire" d="M1000,490 L1040,490"/>
+<text class="small" x="990" y="495" text-anchor="end">TRIG</text>
+<path class="wire" d="M1000,540 L1040,540"/>
+<text class="small" x="990" y="545" text-anchor="end">ECHO</text>
+<path class="wire" d="M1000,565 L1040,565"/>
+<text class="small" x="990" y="570" text-anchor="end">GND</text>
+<rect class="part" x="1040" y="275" width="300" height="100" rx="3"/>
+<text class="lbl" x="1190.0" y="303" text-anchor="middle">DHT22</text>
+<text class="small" x="1190.0" y="325" text-anchor="middle">temperature / humidity</text>
+<path class="wire" d="M1000,295 L1040,295"/>
+<text class="small" x="990" y="300" text-anchor="end">VCC</text>
+<path class="wire" d="M1000,340 L1040,340"/>
+<text class="small" x="990" y="345" text-anchor="end">DATA</text>
+<path class="wire" d="M1000,360 L1040,360"/>
+<text class="small" x="990" y="365" text-anchor="end">GND</text>
+<rect class="part" x="1040" y="625" width="300" height="145" rx="3"/>
+<text class="lbl" x="1190.0" y="653" text-anchor="middle">OLED SSD1306 I2C</text>
+<text class="small" x="1190.0" y="675" text-anchor="middle">address 0x3C; check VCC compatibility</text>
+<path class="wire" d="M1000,650 L1040,650"/>
+<text class="small" x="990" y="655" text-anchor="end">VCC</text>
+<path class="wire" d="M1000,675 L1040,675"/>
+<text class="small" x="990" y="680" text-anchor="end">GND</text>
+<path class="wire" d="M1000,710 L1040,710"/>
+<text class="small" x="990" y="715" text-anchor="end">SDA</text>
+<path class="wire" d="M1000,745 L1040,745"/>
+<text class="small" x="990" y="750" text-anchor="end">SCL</text>
+<path class="wire" d="M410,340 L1000,340"/>
+<path class="wire" d="M410,490 L1000,490"/>
+<path class="wire" d="M410,540 L1000,540"/>
+<path class="wire" d="M410,590 L930,590 L930,710 L1000,710"/>
+<path class="wire" d="M410,630 L950,630 L950,745 L1000,745"/>
+<text class="net" x="680" y="582" text-anchor="middle">SDA / A4</text>
+<text class="net" x="680" y="622" text-anchor="middle">SCL / A5</text>
+<path class="pwr" d="M820,100 L820,275"/>
+<path class="pwr" d="M820,275 L820,320"/>
+<rect class="part" x="806" y="320" width="28" height="40"/>
+<text class="small" x="845" y="345" text-anchor="start">R2 10 kΩ</text>
+<path class="wire" d="M820,360 L820,340"/>
+<path class="wire" d="M820,340 L1000,340"/>
+<path class="pwr" d="M1380,100 L1380,650"/>
+<path class="gnd" d="M1450,360 L1450,840"/>
+<path class="pwr" d="M1340,420 L1380,420"/>
+<path class="pwr" d="M1340,295 L1380,295"/>
+<path class="pwr" d="M1340,650 L1380,650"/>
+<path class="gnd" d="M1340,565 L1450,565"/>
+<path class="gnd" d="M1340,360 L1450,360"/>
+<path class="gnd" d="M1340,675 L1450,675"/>
+<path class="wire" d="M410,390 L500,390"/>
+<rect class="part" x="500" y="375" width="110" height="30"/>
+<text class="small" x="555" y="396" text-anchor="middle">R1 220 Ω</text>
+<path class="wire" d="M610,390 L680,390"/>
+<path class="wire" d="M680 375 L710 390 L680 405 Z M710 375 L710 405"/>
+<path class="wire" d="M710,390 L760,390"/>
+<text class="small" x="695" y="365" text-anchor="middle">D1 LED</text>
+<path class="gnd" d="M760,390 L760,840"/>
+<path class="wire" d="M410,440 L580,440"/>
+<circle cx="620" cy="440" r="28" fill="white" stroke="#111" stroke-width="2"/>
+<path class="wire" d="M605 426 L605 454 L620 440 Z M620 430 Q635 440 620 450 M640 425 Q658 440 640 455"/>
+<text class="small" x="620" y="485" text-anchor="middle">BZ1 пасивний зумер</text>
+<path class="wire" d="M648,440 L700,440"/>
+<path class="gnd" d="M700,440 L700,840"/>
+<rect x="70" y="720" width="680" height="90" fill="white" stroke="#111"/>
+<text class="net" x="90" y="745" text-anchor="start">Примітки:</text>
+<text class="small" x="90" y="770" text-anchor="start">1. Всі GND об’єднані; R1=220 Ω послідовно з LED.</text>
+<text class="small" x="90" y="794" text-anchor="start">2. R2=10 kΩ підтягує DATA DHT22 до +5 V. OLED живити від 5 V лише для сумісного модуля.</text>
+</svg>

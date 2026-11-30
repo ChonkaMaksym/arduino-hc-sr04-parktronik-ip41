@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "author": "Maksym Chonka",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 5,
+      "left": 5,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "sonar",
+      "top": -90,
+      "left": 300,
+      "attrs": {
+        "distance": "9"
+      }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 110,
+      "left": 305,
+      "attrs": {
+        "temperature": "24",
+        "humidity": "40"
+      }
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled",
+      "top": 205,
+      "left": -155,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "red",
+      "top": -55,
+      "left": -100,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -35,
+      "left": -30,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzz",
+      "top": 120,
+      "left": -120,
+      "attrs": {
+        "volume": "0.1"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "sonar:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "sonar:GND",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sonar:TRIG",
+      "uno:7",
+      "green",
+      []
+    ],
+    [
+      "sonar:ECHO",
+      "uno:8",
+      "blue",
+      []
+    ],
+    [
+      "dht:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "dht:GND",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "dht:SDA",
+      "uno:4",
+      "green",
+      []
+    ],
+    [
+      "oled:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "oled:GND",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "oled:SDA",
+      "uno:A4",
+      "green",
+      []
+    ],
+    [
+      "oled:SCL",
+      "uno:A5",
+      "blue",
+      []
+    ],
+    [
+      "r1:1",
+      "uno:5",
+      "green",
+      []
+    ],
+    [
+      "r1:2",
+      "red:A",
+      "green",
+      []
+    ],
+    [
+      "red:C",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "buzz:2",
+      "uno:6",
+      "orange",
+      []
+    ],
+    [
+      "buzz:1",
+      "uno:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
